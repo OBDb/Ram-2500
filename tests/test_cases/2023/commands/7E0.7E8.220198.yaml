@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.220198
 test_cases:
 - expected_values:
+    RAM2500_ENG_TEMEPRATURE: 18
+  response: '7E8056201980012'
+- expected_values:
     RAM2500_ENG_TEMEPRATURE: 8210
   response: '7E8056201982012'

@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.225043
+test_cases:
+- expected_values:
+    RAM2500_ATF_T_7E1_7E1: 102
+  response: 7E9046250438E
+- expected_values:
+    RAM2500_ATF_T_7E1_7E1: 103
+  response: 7E9046250438F
