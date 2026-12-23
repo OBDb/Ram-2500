@@ -4,29 +4,11 @@ test_cases:
     RAM2500_ODO: 57655.296
   response: 7E80562043B1B7E
 - expected_values:
-    RAM2500_ODO: 60219.392
-  response: 7E80562043B1CB7
-- expected_values:
-    RAM2500_ODO: 60243.968
-  response: 7E80562043B1CBA
-- expected_values:
     RAM2500_ODO: 60448.768
   response: 7E80562043B1CD3
 - expected_values:
-    RAM2500_ODO: 61030.4
-  response: 7E80562043B1D1A
-- expected_values:
-    RAM2500_ODO: 61276.16
-  response: 7E80562043B1D38
-- expected_values:
-    RAM2500_ODO: 63905.792
-  response: 7E80562043B1E79
-- expected_values:
-    RAM2500_ODO: 63963.136
-  response: 7E80562043B1E80
-- expected_values:
-    RAM2500_ODO: 64217.088
-  response: 7E80562043B1E9F
-- expected_values:
     RAM2500_ODO: 65191.936
   response: 7E80562043B1F16
+- expected_values:
+    RAM2500_ODO: 70451.2
+  response: 7E80562043B2198

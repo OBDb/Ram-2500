@@ -4,11 +4,17 @@ test_cases:
     RAM2500_GEAR_2: '1'
   response: '7E90462550301'
 - expected_values:
+    RAM2500_GEAR_2: '2'
+  response: '7E90462550302'
+- expected_values:
     RAM2500_GEAR_2: '3'
   response: '7E90462550303'
 - expected_values:
     RAM2500_GEAR_2: '4'
   response: '7E90462550304'
+- expected_values:
+    RAM2500_GEAR_2: '5'
+  response: '7E90462550305'
 - expected_values:
     RAM2500_GEAR_2: '6'
   response: '7E90462550306'
