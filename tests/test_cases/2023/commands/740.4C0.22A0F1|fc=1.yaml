@@ -8,28 +8,28 @@ test_cases:
     4C021004F605D0E0E00
 - expected_values:
     RAM2500_TP_FL_F: 445.5
-    RAM2500_TT_FL_F: 30
-  response: |-
-    4C0100C62A0F1116700
-    4C0210046B05F181800
-- expected_values:
-    RAM2500_TP_FL_F: 445.5
     RAM2500_TT_FL_F: 42
   response: |-
     4C0100C62A0F1116700
     4C0210052B05E606000
 - expected_values:
     RAM2500_TP_FL_F: 448.3
-    RAM2500_TT_FL_F: 30
-  response: |-
-    4C0100C62A0F1118300
-    4C0210046B05D404000
-- expected_values:
-    RAM2500_TP_FL_F: 448.3
     RAM2500_TT_FL_F: 47
   response: |-
     4C0100C62A0F1118300
     4C0210057C05C020200
+- expected_values:
+    RAM2500_TP_FL_F: 455
+    RAM2500_TT_FL_F: 34
+  response: |-
+    4C0100C62A0F111C600
+    4C021004AB05D202000
+- expected_values:
+    RAM2500_TP_FL_F: 455
+    RAM2500_TT_FL_F: 34
+  response: |-
+    4C0100C62A0F111C600
+    4C021004AB15F6E6E00
 - expected_values:
     RAM2500_TP_FL_F: 456.5
     RAM2500_TT_FL_F: 57
