@@ -10,5 +10,5 @@ test_cases:
     RAM2500_ODO: 70451.2
   response: 7E80562043B2198
 - expected_values:
-    RAM2500_ODO: 70950.912
-  response: 7E80562043B21D5
+    RAM2500_ODO: 71008.256
+  response: 7E80562043B21DC
