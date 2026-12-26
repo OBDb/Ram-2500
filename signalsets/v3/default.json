@@ -97,6 +97,14 @@
   "signals": [
     {"id": "RAM2500_ATF_T_V_2", "path": "Transmission", "fmt": { "len": 16, "max": 1023, "div": 64, "unit": "fahrenheit" }, "name": "Transmission fluid temperature v.2"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"21": "1F"}, "freq": 120, "filter": { "from": 2010, "to": 2012 },
+  "signals": [
+    {"id": "RAM2500_DPF_DP_211F", "path": "Emissions", "fmt": {            "len": 8,  "max": 37.23,                   "mul": 73, "div": 500,               "unit": "psi"     }, "name": "DPF differential pressure, 6.7 L Cummins"},
+    {"id": "RAM2500_EGT1_211F",   "path": "Emissions", "fmt": {"bix": 80,  "len": 8,  "max": 4080,                    "mul": 16,                           "unit": "celsius" }, "name": "Exhaust temperature 1, 6.7 L Cummins"},
+    {"id": "RAM2500_EGT2_211F",   "path": "Emissions", "fmt": {"bix": 176, "len": 16, "max": 2047.9375, "min": -2048,            "div": 16,  "sign": true, "unit": "celsius" }, "name": "Exhaust temperature 2, 6.7 L Cummins"},
+    {"id": "RAM2500_EGT3_211F",   "path": "Emissions", "fmt": {"bix": 208, "len": 16, "max": 2047.9375, "min": -2048,            "div": 16,  "sign": true, "unit": "celsius" }, "name": "Exhaust temperature 3, 6.7 L Cummins"},
+    {"id": "RAM2500_EGT4_211F",   "path": "Emissions", "fmt": {"bix": 256, "len": 16, "max": 2047.9375, "min": -2048,            "div": 16,  "sign": true, "unit": "celsius" }, "name": "Exhaust temperature 4, 6.7 L Cummins"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "23"}, "freq": 5, "dbgfilter": { "to": 2013, "years": [2015], "from": 2017 },
   "signals": [
     {"id": "RAM2500_AAT",   "path": "Engine",  "fmt": {           "len": 16, "max": 1023, "div": 64, "unit": "fahrenheit" }, "name": "Ambient air temperature"},
@@ -111,6 +119,26 @@
     {"id": "RAM2500_TRANS_SUMP_T_VAR_1",    "path": "Transmission", "fmt": {"bix": 80, "len": 8,  "max": 1020, "mul": 4,                        "unit": "fahrenheit" }, "name": "Transmission sump temperature, variant 1"},
     {"id": "RAM2500_TRANS_TQ_CONV_T_VAR_1", "path": "Transmission", "fmt": {"bix": 96, "len": 16, "max": 1875, "mul": 9, "div": 320, "add": 32, "unit": "fahrenheit" }, "name": "Transmission torque converter temperature, variant 1"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"21": "3E"}, "freq": 120, "filter": { "from": 2010, "to": 2012 },
+  "signals": [
+    {"id": "RAM2500_SOOT_TIME_213E", "path": "Emissions", "fmt": {"bix": 8,  "len": 16, "max": 65535,             "unit": "seconds" }, "name": "Estimated soot removal time, 6.7 L Cummins"},
+    {"id": "RAM2500_SOOT_IDX_213E",  "path": "Emissions", "fmt": {"bix": 24, "len": 8,  "max": 2.55,  "div": 100, "unit": "scalar"  }, "name": "Pressure-based soot load index, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"21": "3F"}, "freq": 120, "filter": { "from": 2010, "to": 2012 },
+  "signals": [
+    {"id": "RAM2500_EGR_VLV_213F", "path": "Engine", "fmt": {"bix": 32, "len": 16, "max": 511.173,     "mul": 39, "div": 5000, "nullmax": 100.0038, "unit": "percent" }, "name": "EGR airflow valve position, 6.7 L Cummins"},
+    {"id": "RAM2500_CAC_T_213F",   "path": "Engine", "fmt": {"bix": 96, "len": 16, "max": 1023.984375,            "div": 64,                        "unit": "celsius" }, "name": "Intercooler outlet temperature, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"21": "44"}, "freq": 120, "filter": { "years": [2010] },
+  "signals": [
+    {"id": "RAM2500_REGEN_2144", "path": "Emissions", "fmt": {"bix": 383, "len": 1, "max": 1, "unit": "offon" }, "name": "DPF regeneration flag, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"21": "47"}, "freq": 120, "filter": { "from": 2010, "to": 2012 },
+  "signals": [
+    {"id": "RAM2500_OSS_2147",         "path": "Transmission", "fmt": {"bix": 64, "len": 16, "max": 8191.875,              "div": 8,              "unit": "rpm"        }, "name": "Output shaft speed, 6.7 L Cummins"},
+    {"id": "RAM2500_SUMP_T_2147",      "path": "Transmission", "fmt": {"bix": 80, "len": 8,  "max": 1020,        "mul": 4,                        "unit": "fahrenheit" }, "name": "Transmission sump temperature, 6.7 L Cummins"},
+    {"id": "RAM2500_CONVERTER_T_2147", "path": "Transmission", "fmt": {"bix": 96, "len": 16, "max": 1875.171875, "mul": 9, "div": 320, "add": 32, "unit": "fahrenheit" }, "name": "Torque converter temperature, 6.7 L Cummins"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "48"}, "freq": 5, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
   "signals": [
     {"id": "RAM2500_EXH_GAS_T_1_7E0", "path": "Engine", "fmt": {"bix": 112, "len": 16, "max": 32767, "div": 2, "unit": "fahrenheit" }, "name": "Exhaust gas temperature 1"},
@@ -120,6 +148,13 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "4D"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
   "signals": [
     {"id": "RAM2500_SOOT_LOAD", "path": "Engine", "fmt": {"bix": 8, "len": 16, "max": 511, "div": 128, "unit": "gravity" }, "name": "Soot load"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"21": "55"}, "freq": 120, "filter": { "from": 2010, "to": 2012 },
+  "signals": [
+    {"id": "RAM2500_NOX_MASS_2155",     "path": "Emissions", "fmt": {           "len": 16, "max": 18.0836092715, "div": 3624, "unit": "scalar"  }, "name": "Estimated NOx from fuel use, lb, 6.7 L Cummins"},
+    {"id": "RAM2500_REGEN_TIME_2155",   "path": "Emissions", "fmt": {"bix": 32, "len": 16, "max": 1638.375,      "div": 40,   "unit": "seconds" }, "name": "Time since regeneration started, 6.7 L Cummins"},
+    {"id": "RAM2500_REGEN_ACTIVE_2155", "path": "Emissions", "fmt": {"bix": 79, "len": 1,  "max": 1,                          "unit": "offon"   }, "name": "DPF regeneration active, 6.7 L Cummins"},
+    {"id": "RAM2500_REGEN_ENABLE_2155", "path": "Emissions", "fmt": {"bix": 95, "len": 1,  "max": 1,                          "unit": "offon"   }, "name": "Regeneration enable flag, 6.7 L Cummins"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "57"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
   "signals": [
@@ -131,6 +166,27 @@
     {"id": "RAM2500_EOP_7E0", "path": "Engine", "fmt": {           "len": 16, "max": 65535,                                         "unit": "kilopascal" }, "name": "Engine oil pressure"},
     {"id": "RAM2500_EOT_7E0", "path": "Engine", "fmt": {"bix": 56, "len": 16, "max": 6280,  "min": -273, "div": 10, "add": -273.14, "unit": "celsius"    }, "name": "Engine oil temperature"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"21": "6C"}, "freq": 120, "filter": { "years": [2010] },
+  "signals": [
+    {"id": "RAM2500_SOOT_216C", "path": "Emissions", "fmt": {"bix": 8, "len": 16, "max": 511.9921875, "div": 128, "unit": "scalar" }, "name": "Soot mass, g, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"21": "75"}, "freq": 120, "filter": { "from": 2010, "to": 2012 },
+  "signals": [
+    {"id": "RAM2500_EGR_CMD_2175",       "path": "Engine", "fmt": {            "len": 16, "max": 511.9921875,            "div": 128, "nullmax": 100.0078125, "unit": "percent"          }, "name": "EGR valve position, commanded, 6.7 L Cummins"},
+    {"id": "RAM2500_EGR_ORIFICE_T_2175", "path": "Engine", "fmt": {"bix": 40,  "len": 16, "max": 1023.984375,            "div": 64,                          "unit": "celsius"          }, "name": "EGR orifice temperature, 6.7 L Cummins"},
+    {"id": "RAM2500_EGR_FLOW_2175",      "path": "Engine", "fmt": {"bix": 120, "len": 16, "max": 30719.53125, "mul": 15, "div": 32,                          "unit": "kilogramsPerHour" }, "name": "EGR mass flow, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"21": "93"}, "freq": 120, "filter": { "from": 2010, "to": 2012 },
+  "signals": [
+    {"id": "RAM2500_BOOST_2193", "path": "Engine", "fmt": {"bix": 32,  "len": 16, "max": 148.6054421769,            "div": 441,             "unit": "psi"        }, "name": "Boost pressure estimate, 6.7 L Cummins"},
+    {"id": "RAM2500_CC_P_2193",  "path": "Engine", "fmt": {"bix": 96,  "len": 16, "max": 37.2146507666,             "div": 1761,            "unit": "psi"        }, "name": "Crankcase pressure, 6.7 L Cummins"},
+    {"id": "RAM2500_CHG_T_2193", "path": "Engine", "fmt": {"bix": 144, "len": 16, "max": 953.7299578059, "mul": 10, "div": 711,  "add": 32, "unit": "fahrenheit" }, "name": "Charge temperature, 6.7 L Cummins"},
+    {"id": "RAM2500_CHG_P_2193", "path": "Engine", "fmt": {"bix": 160, "len": 16, "max": 296.5384615385,            "div": 221,             "unit": "psi"        }, "name": "Charge pressure, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"21": "99"}, "freq": 120, "filter": { "from": 2010, "to": 2012 },
+  "signals": [
+    {"id": "RAM2500_FUEL_P_IDX_2199", "path": "Fuel", "fmt": { "len": 16, "max": 118.722826087, "div": 552, "unit": "scalar" }, "name": "Fuel pressure display index, 6.7 L Cummins"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "A7"}, "freq": 1,
   "signals": [
     {"id": "RAM2500_AC_HIGH_SIDE_P", "path": "Engine", "fmt": {"bix": 48, "len": 16, "max": 1191, "div": 55, "unit": "psi" }, "name": "Air conditioning high side pressure"}
@@ -138,6 +194,10 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "A8"}, "freq": 30,
   "signals": [
     {"id": "RAM2500_FLI", "path": "Fuel", "fmt": {"bix": 96, "len": 16, "max": 255, "div": 256, "unit": "percent" }, "name": "Fuel level", "suggestedMetric": "fuelTankLevel"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"21": "AB"}, "freq": 120, "filter": { "from": 2010, "to": 2012 },
+  "signals": [
+    {"id": "RAM2500_AC_P_21AB", "path": "Engine", "fmt": {"bix": 48, "len": 16, "max": 1191.5454545455, "div": 55, "unit": "psi" }, "name": "A/C high-side pressure, 6.7 L Cummins"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "B1"}, "freq": 3600, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
@@ -162,6 +222,10 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "B7"}, "freq": 1, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
     {"id": "RAM2500_FUEL_P", "path": "Fuel", "fmt": {"bix": 200, "len": 16, "max": 6553, "div": 10, "unit": "kilopascal" }, "name": "Fuel pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"21": "C1"}, "freq": 120, "filter": { "from": 2010, "to": 2012 },
+  "signals": [
+    {"id": "RAM2500_FUEL_LEVEL_21C1", "path": "Fuel", "fmt": {"bix": 96, "len": 16, "max": 255.99609375, "div": 256, "nullmax": 100.00390625, "unit": "percent" }, "name": "Fuel level, 6.7 L Cummins"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "CA"}, "freq": 5, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
   "signals": [
@@ -525,6 +589,98 @@
   "signals": [
     {"id": "RAM2500_IAT_70B8", "path": "Engine", "fmt": { "len": 16, "max": 1260.2976, "min": -40, "mul": 0.0198412698, "add": -40, "unit": "celsius" }, "name": "Intake manifold air temperature", "suggestedMetric": "intakeAirTemperature"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8100"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_DPF_STATE_228100", "path": "Emissions", "fmt": {"bix": 4, "len": 4, "max": 15, "nullmax": 11, "unit": "scalar" }, "name": "Aftertreatment state code, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8107"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_EGT2_AB_228107", "path": "Emissions", "fmt": {           "len": 16, "max": 2047.9375, "min": -2048,  "div": 16, "sign": true, "unit": "celsius" }, "name": "Exhaust temperature at DOC outlet, AB candidate, 6.7 L Cummins"},
+    {"id": "RAM2500_EGT2_CD_228107", "path": "Emissions", "fmt": {"bix": 16, "len": 16, "max": 32767,     "min": -32768,            "sign": true, "unit": "celsius" }, "name": "Exhaust temperature at DOC outlet, CD candidate, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8108"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_DEF_T_228108", "path": "Emissions", "fmt": {"bix": 16, "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "celsius" }, "name": "DEF temperature, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "810A"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_DEF_LEVEL_22810A", "path": "Emissions", "fmt": {"bix": 24, "len": 8, "max": 255, "nullmax": 101, "unit": "percent" }, "name": "DEF level, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "810D"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_EGT3_AB_22810D", "path": "Emissions", "fmt": {           "len": 16, "max": 2047.9375, "min": -2048,  "div": 16, "sign": true, "unit": "celsius" }, "name": "Exhaust temperature at DPF outlet, AB candidate, 6.7 L Cummins"},
+    {"id": "RAM2500_EGT3_CD_22810D", "path": "Emissions", "fmt": {"bix": 16, "len": 16, "max": 32767,     "min": -32768,            "sign": true, "unit": "celsius" }, "name": "Exhaust temperature at DPF outlet, CD candidate, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "810F"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_EGT4_AB_22810F", "path": "Emissions", "fmt": {           "len": 16, "max": 2047.9375, "min": -2048,  "div": 16, "sign": true, "unit": "celsius" }, "name": "Exhaust temperature at SCR midbed, AB candidate, 6.7 L Cummins"},
+    {"id": "RAM2500_EGT4_CD_22810F", "path": "Emissions", "fmt": {"bix": 16, "len": 16, "max": 32767,     "min": -32768,            "sign": true, "unit": "celsius" }, "name": "Exhaust temperature at SCR midbed, CD candidate, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "811C"}, "freq": 120, "filter": { "from": 2013, "to": 2018 },
+  "signals": [
+    {"id": "RAM2500_BOOST_22811C", "path": "Engine", "fmt": { "len": 16, "max": 150.6551724138, "div": 435, "unit": "psi" }, "name": "Boost pressure, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8122"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_REGEN_H_228122", "path": "Emissions", "fmt": {"bix": 16, "len": 16, "max": 65535, "unit": "hours" }, "name": "Time since active regeneration, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8126"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_FUEL_AVG_228126", "path": "Fuel", "fmt": { "len": 8, "max": 255, "nullmax": 101, "unit": "percent" }, "name": "Fuel level, average, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8142"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_DPF_P_228142", "path": "Emissions", "fmt": { "len": 16, "max": 294.9075, "mul": 9, "div": 2000, "unit": "psi" }, "name": "DPF outlet pressure, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8145"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_EGT5_228145", "path": "Emissions", "fmt": {"bix": 16, "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "celsius" }, "name": "Exhaust temperature at SCR outlet, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8157"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_EGR_POS_228157", "path": "Engine", "fmt": { "len": 16, "max": 4095.9375, "div": 16, "nullmax": 100.0625, "unit": "percent" }, "name": "EGR valve position, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "815D"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_EGR_T_22815D", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 255.9921875, "min": -256, "div": 128, "sign": true, "unit": "celsius" }, "name": "EGR temperature, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8189"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_TC_T_228189", "path": "Transmission", "fmt": { "len": 16, "max": 1023.984375, "div": 64, "unit": "celsius" }, "name": "Torque converter temperature, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "818D"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_TURBO_SPD_22818D", "path": "Engine", "fmt": { "len": 16, "max": 511992.1875, "mul": 1000, "div": 128, "unit": "rpm" }, "name": "Turbocharger speed, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "81A3"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_SUMP_T_2281A3", "path": "Transmission", "fmt": { "len": 16, "max": 511.9921875, "div": 128, "unit": "celsius" }, "name": "Transmission sump temperature, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "81AE"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_RAIL_P_2281AE", "path": "Fuel", "fmt": {"bix": 8, "len": 16, "max": 1900515, "mul": 29, "unit": "psi" }, "name": "Fuel rail pressure, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "81CD"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_TURBO_IN_T_2281CD", "path": "Engine", "fmt": { "len": 8, "max": 1020, "mul": 4, "unit": "celsius" }, "name": "Turbocharger compressor inlet temperature, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "81CF"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_CAC_T_2281CF", "path": "Engine", "fmt": { "len": 16, "max": 1048.56, "mul": 2, "div": 125, "unit": "celsius" }, "name": "Charge air cooler outlet temperature, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "81F9"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_EGT1_AB_2281F9", "path": "Emissions", "fmt": {           "len": 16, "max": 2047.9375, "min": -2048,  "div": 16, "sign": true, "unit": "celsius" }, "name": "Exhaust temperature at DOC inlet, AB candidate, 6.7 L Cummins"},
+    {"id": "RAM2500_EGT1_CD_2281F9", "path": "Emissions", "fmt": {"bix": 16, "len": 16, "max": 32767,     "min": -32768,            "sign": true, "unit": "celsius" }, "name": "Exhaust temperature at DOC inlet, CD candidate, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "9110"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_ATF_T_229110", "path": "Transmission", "fmt": { "len": 16, "max": 1023.984375, "div": 64, "unit": "fahrenheit" }, "name": "Transmission fluid temperature, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "91C0"}, "freq": 120, "filter": { "from": 2010, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_TC_SLIP_2291C0", "path": "Transmission", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "rpm" }, "name": "Torque converter slip, 6.7 L Cummins"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "A001"}, "freq": 0.25,
   "signals": [
     {"id": "RAM2500_TQ_CONV_SLIP_VAR_2", "path": "Transmission", "fmt": {"bix": 48, "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "rpm" }, "name": "Torque converter slip, variant 2"}
@@ -621,6 +777,10 @@
   "signals": [
     {"id": "RAM2500_AFTERTREATMENT_INT", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "scalar" }, "name": "Nitrogen oxides before exhaust treatment, ppm"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "A118"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_NOX_IN_22A118", "path": "Emissions", "fmt": {"bix": 16, "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "scalar" }, "name": "Aftertreatment inlet NOx, ppm, 6.7 L Cummins"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "A11A"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015], "from": 2017 },
   "signals": [
     {"id": "RAM2500_AFTERTREATMENT", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "scalar" }, "name": "Nitrogen oxides after exhaust treatment, ppm"}
@@ -632,6 +792,18 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "A12B"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015], "from": 2017 },
   "signals": [
     {"id": "RAM2500_DEF_QUALITY", "path": "Engine", "fmt": {"bix": 24, "len": 8, "max": 255, "unit": "percent" }, "name": "DEF quality"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "A152"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_NOX_OUT_22A152", "path": "Emissions", "fmt": {"bix": 16, "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "scalar" }, "name": "Aftertreatment outlet NOx, ppm, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "A1E0"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_DEF_RATE_22A1E0", "path": "Emissions", "fmt": {"bix": 16, "len": 16, "max": 65535, "unit": "scalar" }, "name": "DEF dosing rate code, 6.7 L Cummins"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "A1E2"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_DEF_QUALITY_22A1E2", "path": "Emissions", "fmt": {"bix": 24, "len": 8, "max": 255, "nullmax": 101, "unit": "percent" }, "name": "DEF quality, 6.7 L Cummins"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "B010"}, "freq": 5, "dbgfilter": { "to": 2013, "years": [2015], "from": 2017 },
   "signals": [
@@ -726,6 +898,10 @@
           "13": { "description": "Park",         "value": "PARK" }
         }}
     }
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "8102"}, "freq": 120, "filter": { "from": 2013, "to": 2024 },
+  "signals": [
+    {"id": "RAM2500_ATF_ALT_228102", "path": "Transmission", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Transmission fluid temperature, alternate, 6.7 L Cummins"}
   ]},
 { "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"21": "18"}, "freq": 1,
   "signals": [

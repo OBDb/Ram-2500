@@ -1,0 +1,9 @@
+# Synthetic ISO-TP example for the 6.7 L Cummins decoder.
+command_id: 7E0.7E8.22815D|f=2013-2024
+test_cases:
+- expected_values:
+    RAM2500_EGR_T_22815D: 2.5
+  response: 7E80762815D19470140
+- expected_values:
+    RAM2500_EGR_T_22815D: -0.125
+  response: 7E80762815D1947FFF0
