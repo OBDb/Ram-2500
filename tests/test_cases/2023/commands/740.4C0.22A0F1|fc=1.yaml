@@ -1,17 +1,23 @@
 command_id: 740.4C0.22A0F1|fc=1
 test_cases:
 - expected_values:
-    RAM2500_TP_FL_F: 387.8
-    RAM2500_TT_FL_F: 21
+    RAM2500_TP_FL_F: 385
+    RAM2500_TT_FL_F: 18
   response: |-
-    4C0100C62A0F10F2600
-    4C021003D605D0D0D00
+    4C0100C62A0F10F0A00
+    4C021003A605D0E0E00
 - expected_values:
     RAM2500_TP_FL_F: 398
     RAM2500_TT_FL_F: 20
   response: |-
     4C0100C62A0F10F8C00
     4C021003CB05D404000
+- expected_values:
+    RAM2500_TP_FL_F: 400.8
+    RAM2500_TT_FL_F: 20
+  response: |-
+    4C0100C62A0F10FA800
+    4C021003CC05D000000
 - expected_values:
     RAM2500_TP_FL_F: 431
     RAM2500_TT_FL_F: 39
@@ -42,12 +48,6 @@ test_cases:
   response: |-
     4C0100C62A0F1118300
     4C0210057C05C020200
-- expected_values:
-    RAM2500_TP_FL_F: 455
-    RAM2500_TT_FL_F: 34
-  response: |-
-    4C0100C62A0F111C600
-    4C021004AB05D202000
 - expected_values:
     RAM2500_TP_FL_F: 455
     RAM2500_TT_FL_F: 34
