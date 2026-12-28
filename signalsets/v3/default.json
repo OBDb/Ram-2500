@@ -126,8 +126,8 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"21": "3F"}, "freq": 1, "filter": { "from": 2010, "to": 2012 },
   "signals": [
-    {"id": "RAM2500_EGR_AIRFLOW_VLV_213F", "path": "Engine", "fmt": {"bix": 32, "len": 16, "max": 511.173,     "mul": 39, "div": 5000, "nullmax": 100.0038, "unit": "percent" }, "name": "Exhaust gas recirculation airflow valve position"},
-    {"id": "RAM2500_CAC_T_213F",           "path": "Engine", "fmt": {"bix": 96, "len": 16, "max": 1023.984375,            "div": 64,                        "unit": "celsius" }, "name": "Charge air cooler outlet temperature"}
+    {"id": "RAM2500_EGR_AIRFLOW_VLV_213F", "path": "Engine", "fmt": {"bix": 32, "len": 16, "max": 511.173,   "mul": 39, "div": 5000, "nullmax": 100.0038, "unit": "percent" }, "name": "Exhaust gas recirculation airflow valve position"},
+    {"id": "RAM2500_CAC_T_213F",           "path": "Engine", "fmt": {"bix": 96, "len": 16, "max": 1023.9844,            "div": 64,                        "unit": "celsius" }, "name": "Charge air cooler outlet temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"21": "44"}, "freq": 1, "filter": { "from": 2010, "to": 2012 },
   "signals": [
@@ -151,10 +151,10 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"21": "55"}, "freq": 1, "filter": { "from": 2010, "to": 2012 },
   "signals": [
-    {"id": "RAM2500_NOX_MASS_2155",         "path": "Emissions", "fmt": {           "len": 16, "max": 18.0836092715, "div": 3624, "unit": "scalar"  }, "name": "Estimated nitrogen oxides from fuel use, pounds"},
-    {"id": "RAM2500_REGEN_TIME_2155",       "path": "Emissions", "fmt": {"bix": 32, "len": 16, "max": 1638.375,      "div": 40,   "unit": "seconds" }, "name": "Time since regeneration started"},
-    {"id": "RAM2500_DPF_REGEN_ACTIVE_2155", "path": "Emissions", "fmt": {"bix": 79, "len": 1,  "max": 1,                          "unit": "offon"   }, "name": "Particulate filter regeneration active",          "suggestedMetric": "particulateFilterRegenerating"},
-    {"id": "RAM2500_REGEN_ENABLE_2155",     "path": "Emissions", "fmt": {"bix": 95, "len": 1,  "max": 1,                          "unit": "offon"   }, "name": "Regeneration enabled"}
+    {"id": "RAM2500_NOX_MASS_2155",         "path": "Emissions", "fmt": {           "len": 16, "max": 18.0837,  "div": 3624, "unit": "scalar"  }, "name": "Estimated nitrogen oxides from fuel use, pounds"},
+    {"id": "RAM2500_REGEN_TIME_2155",       "path": "Emissions", "fmt": {"bix": 32, "len": 16, "max": 1638.375, "div": 40,   "unit": "seconds" }, "name": "Time since regeneration started"},
+    {"id": "RAM2500_DPF_REGEN_ACTIVE_2155", "path": "Emissions", "fmt": {"bix": 79, "len": 1,  "max": 1,                     "unit": "offon"   }, "name": "Particulate filter regeneration active",          "suggestedMetric": "particulateFilterRegenerating"},
+    {"id": "RAM2500_REGEN_ENABLE_2155",     "path": "Emissions", "fmt": {"bix": 95, "len": 1,  "max": 1,                     "unit": "offon"   }, "name": "Regeneration enabled"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "57"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
   "signals": [
@@ -168,13 +168,13 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"21": "6C"}, "freq": 1, "filter": { "from": 2010, "to": 2012 },
   "signals": [
-    {"id": "RAM2500_SOOT_MASS_216C", "path": "Emissions", "fmt": {"bix": 8, "len": 16, "max": 511.9921875, "div": 128, "unit": "scalar" }, "name": "Soot mass, grams"}
+    {"id": "RAM2500_SOOT_MASS_216C", "path": "Emissions", "fmt": {"bix": 8, "len": 16, "max": 511.9922, "div": 128, "unit": "scalar" }, "name": "Soot mass, grams"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"21": "75"}, "freq": 1, "filter": { "from": 2010, "to": 2012 },
   "signals": [
     {"id": "RAM2500_EGR_CMD_2175",       "path": "Engine", "fmt": {            "len": 16, "max": 511.9921875,            "div": 128, "nullmax": 100.0078125, "unit": "percent"          }, "name": "Exhaust gas recirculation valve, commanded position"},
-    {"id": "RAM2500_EGR_ORIFICE_T_2175", "path": "Engine", "fmt": {"bix": 40,  "len": 16, "max": 1023.984375,            "div": 64,                          "unit": "celsius"          }, "name": "Exhaust gas recirculation orifice temperature"},
-    {"id": "RAM2500_EGR_FLOW_2175",      "path": "Engine", "fmt": {"bix": 120, "len": 16, "max": 30719.53125, "mul": 15, "div": 32,                          "unit": "kilogramsPerHour" }, "name": "Exhaust gas recirculation mass flow"}
+    {"id": "RAM2500_EGR_ORIFICE_T_2175", "path": "Engine", "fmt": {"bix": 40,  "len": 16, "max": 1023.9844,              "div": 64,                          "unit": "celsius"          }, "name": "Exhaust gas recirculation orifice temperature"},
+    {"id": "RAM2500_EGR_FLOW_2175",      "path": "Engine", "fmt": {"bix": 120, "len": 16, "max": 30719.5313,  "mul": 15, "div": 32,                          "unit": "kilogramsPerHour" }, "name": "Exhaust gas recirculation mass flow"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"21": "93"}, "freq": 1, "filter": { "from": 2010, "to": 2012 },
   "signals": [
@@ -639,11 +639,11 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "815D"}, "freq": 5, "filter": { "from": 2013, "to": 2024 },
   "signals": [
-    {"id": "RAM2500_EGR_T_815D", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 255.9921875, "min": -256, "div": 128, "sign": true, "unit": "celsius" }, "name": "Exhaust gas recirculation temperature"}
+    {"id": "RAM2500_EGR_T_815D", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 255.9922, "min": -256, "div": 128, "sign": true, "unit": "celsius" }, "name": "Exhaust gas recirculation temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8189"}, "freq": 5, "filter": { "from": 2013, "to": 2024 },
   "signals": [
-    {"id": "RAM2500_TQ_CONV_T_8189", "path": "Transmission", "fmt": { "len": 16, "max": 1023.984375, "div": 64, "unit": "celsius" }, "name": "Torque converter temperature"}
+    {"id": "RAM2500_TQ_CONV_T_8189", "path": "Transmission", "fmt": { "len": 16, "max": 1023.9844, "div": 64, "unit": "celsius" }, "name": "Torque converter temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "818D"}, "freq": 0.25, "filter": { "from": 2013, "to": 2024 },
   "signals": [
@@ -651,7 +651,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "81A3"}, "freq": 5, "filter": { "from": 2013, "to": 2024 },
   "signals": [
-    {"id": "RAM2500_TRANS_SUMP_T_81A3", "path": "Transmission", "fmt": { "len": 16, "max": 511.9921875, "div": 128, "unit": "celsius" }, "name": "Transmission sump temperature"}
+    {"id": "RAM2500_TRANS_SUMP_T_81A3", "path": "Transmission", "fmt": { "len": 16, "max": 511.9922, "div": 128, "unit": "celsius" }, "name": "Transmission sump temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "81AE"}, "freq": 1, "filter": { "from": 2013, "to": 2024 },
   "signals": [
@@ -671,7 +671,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "9110"}, "freq": 5, "filter": { "from": 2013, "to": 2024 },
   "signals": [
-    {"id": "RAM2500_ATF_T_9110", "path": "Transmission", "fmt": { "len": 16, "max": 1023.984375, "div": 64, "unit": "fahrenheit" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
+    {"id": "RAM2500_ATF_T_9110", "path": "Transmission", "fmt": { "len": 16, "max": 1023.9844, "div": 64, "unit": "fahrenheit" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "91C0"}, "freq": 0.25, "filter": { "from": 2010, "to": 2024 },
   "signals": [
@@ -819,7 +819,7 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "fcm1": true, "dbg": true, "cmd": {"21": "18"}, "freq": 1,
   "signals": [
-    {"id": "RAM2500_ATF_T_3RDGEN", "path": "Engine", "fmt": { "len": 16, "max": 983.984375, "min": -40, "div": 64, "add": -40, "unit": "fahrenheit" }, "name": "Automatic transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
+    {"id": "RAM2500_ATF_T_3RDGEN", "path": "Engine", "fmt": { "len": 16, "max": 983.9844, "min": -40, "div": 64, "add": -40, "unit": "fahrenheit" }, "name": "Automatic transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"21": "30"}, "freq": 5,
   "signals": [
